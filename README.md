@@ -29,3 +29,7 @@ The exercise generates an offline identity review. The included output passes on
 The included source snapshot is the seven-format [Thoth publication export](https://export.thoth.pub/specifications/onix_3.0::thoth/work/2b63a26d-0db1-4200-983f-8b69d9821d8b). Thoth and Open Book Publishers release these metadata under [CC0](https://www.openbookpublishers.com/libraries/marc-records). The source book’s publication rights are separate. The practice workbook and Python script are provided under the MIT license in this repository.
 
 [Trade guidance for different product forms](https://www.bowker.com/siteassets/files/pdf-files/onix_submission_guidelines.pdf) · [Related author and publisher accounting exercises](https://bulldo.gs/demos/author-royalties/#edition-register)
+
+## Chapter page ranges in a full export
+
+What happens to the chapter records outside the edition sample? A second exercise follows 34 chapter DOIs across fourteen editions. Compare the original page labels and counts in the register, and see which remaining metadata gap keeps both complete exports on hold. [Chapter page review](chapter-pages/README.md)
