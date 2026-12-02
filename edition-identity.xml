@@ -1,0 +1,521 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ONIXMessage xmlns="http://ns.editeur.org/onix/3.0/reference" release="3.0">
+  <Header>
+    <Sender>
+      <SenderName>bulldo.gs offline edition review</SenderName>
+    </Sender>
+    <SentDateTime>20261202</SentDateTime>
+  </Header>
+  <Product>
+    <RecordReference>bulldo.gs-offline-review-9781783747979</RecordReference>
+    <NotificationType>03</NotificationType>
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9781783747979</IDValue>
+    </ProductIdentifier>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>BC</ProductForm>
+      <PrimaryContentType>10</PrimaryContentType>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>234</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>23.4</Measurement>
+        <MeasureUnitCode>cm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>9.21</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>156</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>15.6</Measurement>
+        <MeasureUnitCode>cm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>6.14</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>12</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>1.2</Measurement>
+        <MeasureUnitCode>cm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>0.47</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>08</MeasureType>
+        <Measurement>737</Measurement>
+        <MeasureUnitCode>gr</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>08</MeasureType>
+        <Measurement>26</Measurement>
+        <MeasureUnitCode>oz</MeasureUnitCode>
+      </Measure>
+      <EpubLicense>
+        <EpubLicenseName>Creative Commons Attribution 4.0 International license (CC BY 4.0).</EpubLicenseName>
+        <EpubLicenseExpression>
+          <EpubLicenseExpressionType>02</EpubLicenseExpressionType>
+          <EpubLicenseExpressionLink>http://creativecommons.org/licenses/by/4.0/</EpubLicenseExpressionLink>
+        </EpubLicenseExpression>
+      </EpubLicense>
+      <Collection>
+        <CollectionType>10</CollectionType>
+        <CollectionIdentifier>
+          <CollectionIDType>01</CollectionIDType>
+          <IDTypeName>Series ID</IDTypeName>
+          <IDValue>85c48355-467d-436d-90c9-fe97626c22c8</IDValue>
+        </CollectionIdentifier>
+        <CollectionIdentifier>
+          <CollectionIDType>02</CollectionIDType>
+          <IDValue>23996676</IDValue>
+        </CollectionIdentifier>
+        <CollectionIdentifier>
+          <CollectionIDType>01</CollectionIDType>
+          <IDTypeName>Series URL</IDTypeName>
+          <IDValue>https://www.openbookpublishers.com/series/2399-6676</IDValue>
+        </CollectionIdentifier>
+        <CollectionSequence>
+          <CollectionSequenceType>03</CollectionSequenceType>
+          <CollectionSequenceNumber>8</CollectionSequenceNumber>
+        </CollectionSequence>
+        <TitleDetail>
+          <TitleType>01</TitleType>
+          <TitleElement>
+            <TitleElementLevel>02</TitleElementLevel>
+            <TitleText>Open Reports Series</TitleText>
+          </TitleElement>
+        </TitleDetail>
+      </Collection>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText language="eng">Engaging Researchers with Data Management</TitleText>
+          <Subtitle language="eng">The Cookbook</Subtitle>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <NameIdentifier>
+          <NameIDType>21</NameIDType>
+          <IDValue>000000024369196X</IDValue>
+        </NameIdentifier>
+        <PersonName>Connie Clare</PersonName>
+        <NamesBeforeKey>Connie</NamesBeforeKey>
+        <KeyNames>Clare</KeyNames>
+        <ProfessionalAffiliation>
+          <Affiliation>Technische Universiteit Delft</Affiliation>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>2</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <NameIdentifier>
+          <NameIDType>21</NameIDType>
+          <IDValue>000000019111182X</IDValue>
+        </NameIdentifier>
+        <PersonName>Maria Cruz</PersonName>
+        <NamesBeforeKey>Maria</NamesBeforeKey>
+        <KeyNames>Cruz</KeyNames>
+        <ProfessionalAffiliation>
+          <Affiliation>VU Amsterdam</Affiliation>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>3</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <PersonName>Elli Papadopoulou</PersonName>
+        <NamesBeforeKey>Elli</NamesBeforeKey>
+        <KeyNames>Papadopoulou</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>4</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <NameIdentifier>
+          <NameIDType>21</NameIDType>
+          <IDValue>0000000247375673</IDValue>
+        </NameIdentifier>
+        <PersonName>James Savage</PersonName>
+        <NamesBeforeKey>James</NamesBeforeKey>
+        <KeyNames>Savage</KeyNames>
+        <ProfessionalAffiliation>
+          <Affiliation>University of Cambridge</Affiliation>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>5</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <NameIdentifier>
+          <NameIDType>21</NameIDType>
+          <IDValue>0000000185205598</IDValue>
+        </NameIdentifier>
+        <PersonName>Marta Teperek</PersonName>
+        <NamesBeforeKey>Marta</NamesBeforeKey>
+        <KeyNames>Teperek</KeyNames>
+        <ProfessionalAffiliation>
+          <Affiliation>Technische Universiteit Delft</Affiliation>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>6</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <NameIdentifier>
+          <NameIDType>21</NameIDType>
+          <IDValue>0000000332144271</IDValue>
+        </NameIdentifier>
+        <PersonName>Yan Wang</PersonName>
+        <NamesBeforeKey>Yan</NamesBeforeKey>
+        <KeyNames>Wang</KeyNames>
+        <ProfessionalAffiliation>
+          <Affiliation>Technische Universiteit Delft</Affiliation>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Language>
+        <LanguageRole>01</LanguageRole>
+        <LanguageCode>eng</LanguageCode>
+      </Language>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>170</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+      <AncillaryContent>
+        <AncillaryContentType>09</AncillaryContentType>
+        <Number>25</Number>
+      </AncillaryContent>
+      <AncillaryContent>
+        <AncillaryContentType>11</AncillaryContentType>
+        <Number>23</Number>
+      </AncillaryContent>
+      <AncillaryContent>
+        <AncillaryContentType>00</AncillaryContentType>
+        <AncillaryContentDescription>Videos</AncillaryContentDescription>
+        <Number>0</Number>
+      </AncillaryContent>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>COM021030</SubjectCode>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>B2</SubjectSchemeIdentifier>
+        <SubjectHeadingText>Digital Humanities</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>12</SubjectSchemeIdentifier>
+        <SubjectCode>GPS</SubjectCode>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>04</SubjectSchemeIdentifier>
+        <SubjectCode>Q180.55.E4</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>12</SubjectSchemeIdentifier>
+        <SubjectCode>GP</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>B2</SubjectSchemeIdentifier>
+        <SubjectHeadingText>Reference Books</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>SCI043000</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>12</SubjectSchemeIdentifier>
+        <SubjectCode>KJMV6</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>REF020000</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>SOC024000</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>12</SubjectSchemeIdentifier>
+        <SubjectCode>UNC</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>12</SubjectSchemeIdentifier>
+        <SubjectCode>UNF</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+        <SubjectHeadingText>Effective Research Data Management; RDM; data; research integrity; reproducible research; support to researchers</SubjectHeadingText>
+      </Subject>
+      <Audience>
+        <AudienceCodeType>01</AudienceCodeType>
+        <AudienceCodeValue>06</AudienceCodeValue>
+      </Audience>
+    </DescriptiveDetail>
+    <RelatedMaterial>
+      <RelatedProduct>
+        <ProductRelationCode>06</ProductRelationCode>
+        <ProductIdentifier>
+          <ProductIDType>15</ProductIDType>
+          <IDValue>9781783748006</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+          <ProductIDType>03</ProductIDType>
+          <IDValue>9781783748006</IDValue>
+        </ProductIdentifier>
+      </RelatedProduct>
+    </RelatedMaterial>
+  </Product>
+  <Product>
+    <RecordReference>bulldo.gs-offline-review-9781783748006</RecordReference>
+    <NotificationType>03</NotificationType>
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9781783748006</IDValue>
+    </ProductIdentifier>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>EB</ProductForm>
+      <ProductFormDetail>E101</ProductFormDetail>
+      <PrimaryContentType>10</PrimaryContentType>
+      <EpubLicense>
+        <EpubLicenseName>Creative Commons Attribution 4.0 International license (CC BY 4.0).</EpubLicenseName>
+        <EpubLicenseExpression>
+          <EpubLicenseExpressionType>02</EpubLicenseExpressionType>
+          <EpubLicenseExpressionLink>http://creativecommons.org/licenses/by/4.0/</EpubLicenseExpressionLink>
+        </EpubLicenseExpression>
+      </EpubLicense>
+      <Collection>
+        <CollectionType>10</CollectionType>
+        <CollectionIdentifier>
+          <CollectionIDType>01</CollectionIDType>
+          <IDTypeName>Series ID</IDTypeName>
+          <IDValue>85c48355-467d-436d-90c9-fe97626c22c8</IDValue>
+        </CollectionIdentifier>
+        <CollectionIdentifier>
+          <CollectionIDType>02</CollectionIDType>
+          <IDValue>23996676</IDValue>
+        </CollectionIdentifier>
+        <CollectionIdentifier>
+          <CollectionIDType>01</CollectionIDType>
+          <IDTypeName>Series URL</IDTypeName>
+          <IDValue>https://www.openbookpublishers.com/series/2399-6676</IDValue>
+        </CollectionIdentifier>
+        <CollectionSequence>
+          <CollectionSequenceType>03</CollectionSequenceType>
+          <CollectionSequenceNumber>8</CollectionSequenceNumber>
+        </CollectionSequence>
+        <TitleDetail>
+          <TitleType>01</TitleType>
+          <TitleElement>
+            <TitleElementLevel>02</TitleElementLevel>
+            <TitleText>Open Reports Series</TitleText>
+          </TitleElement>
+        </TitleDetail>
+      </Collection>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText language="eng">Engaging Researchers with Data Management</TitleText>
+          <Subtitle language="eng">The Cookbook</Subtitle>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <NameIdentifier>
+          <NameIDType>21</NameIDType>
+          <IDValue>000000024369196X</IDValue>
+        </NameIdentifier>
+        <PersonName>Connie Clare</PersonName>
+        <NamesBeforeKey>Connie</NamesBeforeKey>
+        <KeyNames>Clare</KeyNames>
+        <ProfessionalAffiliation>
+          <Affiliation>Technische Universiteit Delft</Affiliation>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>2</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <NameIdentifier>
+          <NameIDType>21</NameIDType>
+          <IDValue>000000019111182X</IDValue>
+        </NameIdentifier>
+        <PersonName>Maria Cruz</PersonName>
+        <NamesBeforeKey>Maria</NamesBeforeKey>
+        <KeyNames>Cruz</KeyNames>
+        <ProfessionalAffiliation>
+          <Affiliation>VU Amsterdam</Affiliation>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>3</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <PersonName>Elli Papadopoulou</PersonName>
+        <NamesBeforeKey>Elli</NamesBeforeKey>
+        <KeyNames>Papadopoulou</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>4</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <NameIdentifier>
+          <NameIDType>21</NameIDType>
+          <IDValue>0000000247375673</IDValue>
+        </NameIdentifier>
+        <PersonName>James Savage</PersonName>
+        <NamesBeforeKey>James</NamesBeforeKey>
+        <KeyNames>Savage</KeyNames>
+        <ProfessionalAffiliation>
+          <Affiliation>University of Cambridge</Affiliation>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>5</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <NameIdentifier>
+          <NameIDType>21</NameIDType>
+          <IDValue>0000000185205598</IDValue>
+        </NameIdentifier>
+        <PersonName>Marta Teperek</PersonName>
+        <NamesBeforeKey>Marta</NamesBeforeKey>
+        <KeyNames>Teperek</KeyNames>
+        <ProfessionalAffiliation>
+          <Affiliation>Technische Universiteit Delft</Affiliation>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>6</SequenceNumber>
+        <ContributorRole>B01</ContributorRole>
+        <NameIdentifier>
+          <NameIDType>21</NameIDType>
+          <IDValue>0000000332144271</IDValue>
+        </NameIdentifier>
+        <PersonName>Yan Wang</PersonName>
+        <NamesBeforeKey>Yan</NamesBeforeKey>
+        <KeyNames>Wang</KeyNames>
+        <ProfessionalAffiliation>
+          <Affiliation>Technische Universiteit Delft</Affiliation>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Language>
+        <LanguageRole>01</LanguageRole>
+        <LanguageCode>eng</LanguageCode>
+      </Language>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>170</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+      <AncillaryContent>
+        <AncillaryContentType>09</AncillaryContentType>
+        <Number>25</Number>
+      </AncillaryContent>
+      <AncillaryContent>
+        <AncillaryContentType>11</AncillaryContentType>
+        <Number>23</Number>
+      </AncillaryContent>
+      <AncillaryContent>
+        <AncillaryContentType>00</AncillaryContentType>
+        <AncillaryContentDescription>Videos</AncillaryContentDescription>
+        <Number>0</Number>
+      </AncillaryContent>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>COM021030</SubjectCode>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>B2</SubjectSchemeIdentifier>
+        <SubjectHeadingText>Digital Humanities</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>12</SubjectSchemeIdentifier>
+        <SubjectCode>GPS</SubjectCode>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>04</SubjectSchemeIdentifier>
+        <SubjectCode>Q180.55.E4</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>12</SubjectSchemeIdentifier>
+        <SubjectCode>GP</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>B2</SubjectSchemeIdentifier>
+        <SubjectHeadingText>Reference Books</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>SCI043000</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>12</SubjectSchemeIdentifier>
+        <SubjectCode>KJMV6</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>REF020000</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>SOC024000</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>12</SubjectSchemeIdentifier>
+        <SubjectCode>UNC</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>12</SubjectSchemeIdentifier>
+        <SubjectCode>UNF</SubjectCode>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+        <SubjectHeadingText>Effective Research Data Management; RDM; data; research integrity; reproducible research; support to researchers</SubjectHeadingText>
+      </Subject>
+      <Audience>
+        <AudienceCodeType>01</AudienceCodeType>
+        <AudienceCodeValue>06</AudienceCodeValue>
+      </Audience>
+    </DescriptiveDetail>
+    <RelatedMaterial>
+      <RelatedProduct>
+        <ProductRelationCode>06</ProductRelationCode>
+        <ProductIdentifier>
+          <ProductIDType>15</ProductIDType>
+          <IDValue>9781783747979</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+          <ProductIDType>03</ProductIDType>
+          <IDValue>9781783747979</IDValue>
+        </ProductIdentifier>
+      </RelatedProduct>
+    </RelatedMaterial>
+  </Product>
+</ONIXMessage>
